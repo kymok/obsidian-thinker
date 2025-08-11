@@ -1,0 +1,71 @@
+:root {
+	--theme-line-height: 1.75;
+	--theme-heading-line-height-multiple: 1;
+	--theme-heading-weight: 800;
+}
+
+body {
+	--radius-s: 0px;
+	--radius-m: 0px;
+	--radius-l: 0px;
+	--input-radius: 0px;
+	--tab-radius-active: 0px;
+	--checkbox-radius: 0px;
+	--toggle-radius: 0px;
+	--toggle-thumb-radius: 0px;
+	--slider-thumb-radius: 0px;
+
+	--line-height-normal: var(--theme-line-height);
+	--p-spacing: 0;
+	--heading-spacing: 0;
+	--h1-line-height: calc(var(--theme-line-height) * var(--theme-heading-line-height-multiple));
+	--h2-line-height: calc(var(--theme-line-height) * var(--theme-heading-line-height-multiple));
+	--h3-line-height: calc(var(--theme-line-height) * var(--theme-heading-line-height-multiple));
+	--h4-line-height: calc(var(--theme-line-height) * var(--theme-heading-line-height-multiple));
+	--h5-line-height: calc(var(--theme-line-height) * var(--theme-heading-line-height-multiple));
+	--h6-line-height: calc(var(--theme-line-height) * var(--theme-heading-line-height-multiple));
+	--h1-size: var(--font-text-size);
+	--h2-size: var(--font-text-size);
+	--h3-size: var(--font-text-size);
+	--h4-size: var(--font-text-size);
+	--h5-size: var(--font-text-size);
+	--h6-size: var(--font-text-size);
+	--h1-weight: var(--theme-heading-weight);
+	--h2-weight: var(--theme-heading-weight);
+	--h3-weight: var(--theme-heading-weight);
+	--h4-weight: var(--theme-heading-weight);
+	--h5-weight: var(--theme-heading-weight);
+	--h6-weight: var(--theme-heading-weight);
+
+	--list-spacing: 0;
+	--list-indent: calc(var(--font-text-size) * 1.85); /* Dirty hack for Mac + Inter */
+	--list-indent-editing: calc(var(--font-text-size) * 1.2); /* Dirty hack for Mac + Inter */
+	--list-bullet-size: calc(var(--font-text-size) * 0.4);
+}
+
+body * {
+	letter-spacing: 0;
+}
+
+.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+	display: none;
+}
+
+svg * {
+	stroke-linecap: square;
+	stroke-linejoin: miter;
+	rx: 0;
+	ry: 0;
+}
+
+.menu {
+	padding: var(--size-2-1);
+}
+
+.menu-item {
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.menu-separator {
+	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
